@@ -7,6 +7,22 @@ Publications in [Google Scholar](https://scholar.google.com/citations?user=5yuc2
 
 <div class="publication-list">
   <article class="publication-item">
+    <img class="publication-thumbnail" src="/assets/images/publications/thumbs/benchetrit26ral-adapt.png" alt="Anytime density-adaptive belief trees thumbnail">
+    <div class="publication-content">
+      <h2 class="publication-title">Anytime Density-Adaptive Planning in ρPOMDPs</h2>
+      <p class="publication-authors">Ron Benchetrit, <strong>Idan Lev-Yehudi</strong>, Tamir Shazman, Vadim Indelman</p>
+      <p class="publication-venue"><em>IEEE Robotics and Automation Letters 12.1, pp. 550-557, 2027. (RA-L)</em></p>
+      <p>Online tree search with particle beliefs that are both anytime and density-adaptive, with fast incremental entropy rewards.</p>
+      <p class="publication-links">
+        <a href="https://doi.org/10.1109/LRA.2026.3754303" class="btn btn--primary btn--small btn--top btn--spacing">Paper</a>
+        <a href="https://anpl-technion.github.io/Publications/Benchetrit26ral.pdf" class="btn btn--primary btn--small btn--top btn--spacing">Accepted Version</a>
+        <a href="https://github.com/ronbenc/adapt-rhopomdp" class="btn btn--primary btn--small btn--top btn--spacing">Code</a>
+        <a href="https://arxiv.org/pdf/2502.02549" class="btn btn--primary btn--small btn--top btn--spacing" title="Anytime Incremental ρPOMDP Planning in Continuous Spaces (arXiv, 2025)">Earlier Preprint</a>
+      </p>
+    </div>
+  </article>
+
+  <article class="publication-item">
     <img class="publication-thumbnail" src="/assets/images/publications/thumbs/levyehudi26arxiv-gss.png" alt="Graph Sparse Sampling planning graph thumbnail">
     <div class="publication-content">
       <h2 class="publication-title">Graph Sparse Sampling: Breaking the Curse of the Horizon in Continuous MDP Planning</h2>
@@ -15,6 +31,7 @@ Publications in [Google Scholar](https://scholar.google.com/citations?user=5yuc2
       <p>MDP planning via graph shared samples leads to a GPU-friendly planner with finite-sample guarantees.</p>
       <p class="publication-links">
         <a href="https://arxiv.org/pdf/2607.05359" class="btn btn--primary btn--small btn--top btn--spacing">Paper</a>
+        <a href="https://github.com/IdanLevYehudi/GraphSparseSampling" class="btn btn--primary btn--small btn--top btn--spacing">Code</a>
       </p>
     </div>
   </article>
@@ -24,10 +41,12 @@ Publications in [Google Scholar](https://scholar.google.com/citations?user=5yuc2
     <div class="publication-content">
       <h2 class="publication-title">Action-Gradient Monte Carlo Tree Search for Non-Parametric Continuous (PO)MDPs</h2>
       <p class="publication-authors"><strong>Idan Lev-Yehudi</strong>, Michael Novitsky, Moran Barenboim, Ron Benchetrit, Vadim Indelman</p>
-      <p class="publication-venue"><em>Accepted to the 35th International Joint Conference on Artificial Intelligence (IJCAI-ECAI 2026)</em></p>
+      <p class="publication-venue"><em>Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence, pp. 4474-4482. 2026. (IJCAI-ECAI 2026)</em></p>
       <p>Online MDP &amp; POMDP planning using gradient-enhanced MCTS with consistent value estimates.</p>
       <p class="publication-links">
-        <a href="https://arxiv.org/pdf/2503.12181" class="btn btn--primary btn--small btn--top btn--spacing">Paper</a>
+        <a href="https://www.ijcai.org/proceedings/2026/498" class="btn btn--primary btn--small btn--top btn--spacing">Paper</a>
+        <a href="https://arxiv.org/pdf/2503.12181" class="btn btn--primary btn--small btn--top btn--spacing">Extended Version</a>
+        <a href="https://github.com/IdanLevYehudi/ActionGradientMCTS.jl" class="btn btn--primary btn--small btn--top btn--spacing">Code</a>
       </p>
     </div>
   </article>
@@ -71,23 +90,6 @@ Publications in [Google Scholar](https://scholar.google.com/citations?user=5yuc2
       <p>Dynamic pruning of data association hypotheses in POMDP planning based on deterministic value loss guarantees.</p>
       <p class="publication-links">
         <a href="https://ieeexplore.ieee.org/document/10238723" class="btn btn--primary btn--small btn--top btn--spacing">Paper</a>
-      </p>
-    </div>
-  </article>
-</div>
-
-## Preprints
-
-<div class="publication-list">
-  <article class="publication-item">
-    <img class="publication-thumbnail" src="/assets/images/publications/thumbs/benchetrit25arxiv-trees.png" alt="Anytime incremental rho-POMDP planning thumbnail">
-    <div class="publication-content">
-      <h2 class="publication-title">Anytime Incremental $\rho$POMDP Planning in Continuous Spaces</h2>
-      <p class="publication-authors">Ron Benchetrit, <strong>Idan Lev-Yehudi</strong>, Andrey Zhitnikov, Vadim Indelman</p>
-      <p class="publication-venue"><em>arXiv preprint, 2025.</em></p>
-      <p>Practical incremental POMDP planner for entropy and information objectives.</p>
-      <p class="publication-links">
-        <a href="https://arxiv.org/pdf/2502.02549" class="btn btn--primary btn--small btn--top btn--spacing">Paper</a>
       </p>
     </div>
   </article>
